@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "badi-calendar"
+version = "1.0.0"
+description = "Badí' (Bahá'í) Calendar CLI — like Unix cal for the Badí' calendar"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+badi-cal = "badi_calendar.main:main"
+
+[tool.setuptools.packages.find]
+include = ["badi_calendar*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv venv:*)",
+      "Bash(source:*)",
+      "Bash(uv pip install:*)",
+      "Bash(pytest:*)",
+      "Bash(badi-cal:*)",
+      "Bash(uv tool install:*)"
+    ]
+  }
+}
